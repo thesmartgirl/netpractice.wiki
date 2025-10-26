@@ -9,7 +9,7 @@ direct connection -> same subnet
    
 
 10.0.0.0
-172.0.0.0
+127.0.0.0
 192.168.0.0   
   
 don't use default route in Internet  
