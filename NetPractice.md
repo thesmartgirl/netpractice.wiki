@@ -15,3 +15,6 @@ all ones --> broadcast address --> invalid ip
 192.168.0.0   
   
 don't use default route in Internet  
+
+use bc   
+obase=A;ibase=2;  
