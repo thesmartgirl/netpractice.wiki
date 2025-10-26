@@ -5,7 +5,7 @@ switch -> send to all interfaces
 router -> matching interface -> routing table  
 direct connection -> same subnet  
 
-
+no overlapping networks on the router  
    
 
 10.0.0.0
