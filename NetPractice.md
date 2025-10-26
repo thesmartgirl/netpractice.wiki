@@ -4,6 +4,9 @@ Welcome to the netpractice wiki!
 * switch -> send to all interfaces
 * router -> matching interface -> routing table
 * direct connection -> same subnet
+``
+
+
 
 * 10.0.0.0
 * 172.0.0.0
