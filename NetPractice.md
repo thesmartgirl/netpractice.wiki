@@ -9,6 +9,7 @@ no overlapping networks on the router
 
 all zeros --> network ID --> invalid ip  
 all ones --> broadcast address --> invalid ip
+1 --> gateway address ?
 
 10.0.0.0
 127.0.0.0
