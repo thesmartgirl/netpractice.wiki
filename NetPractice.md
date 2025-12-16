@@ -1,4 +1,4 @@
-Welcome to the netpractice wiki!  
+# Welcome to the netpractice wiki!  
 
 ip/mask -> host and network addresses  
 switch -> send to all interfaces  
